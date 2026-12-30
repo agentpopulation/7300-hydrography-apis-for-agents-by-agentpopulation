@@ -1,0 +1,48 @@
+{
+ "repo": "7300-hydrography-apis-for-agents-by-agentpopulation",
+ "title": "Hydrography API endpoints",
+ "kind": "topic",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 7331,
+ "unique_urls": 7331,
+ "services": 1456,
+ "formats": {
+  "json": 7099,
+  "xml": 90,
+  "geojson": 138,
+  "csv": 4
+ },
+ "categories": {
+  "Navigation & Geo/Maps": 3192,
+  "Government & Open Data": 2074,
+  "Hydrology & Oceans": 895,
+  "Environment": 470,
+  "Transport & Mobility": 341,
+  "Weather & Climate": 119,
+  "Statistics & Economy": 84,
+  "Hazards": 70,
+  "Energy": 25,
+  "Science": 23,
+  "Maritime": 20,
+  "Aviation": 13,
+  "Health": 4,
+  "Finance": 1
+ },
+ "tested_range": {
+  "min": "2026-12-16",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows whose title contains one of these words: `hydrography, hydro, nhd`; rows of organisations tagged `coursework-org` and rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/Hydrography_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 7331
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
